@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<<<<<<< HEAD
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -63,3 +64,42 @@
 </body>
 </html>
    
+=======
+<html>
+<head>
+  <title>Student Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Student Management System</h1>
+
+  <div class="form">
+    <input type="text" id="name" placeholder="Student Name">
+    <input type="number" id="grade" placeholder="Student Grade">
+    <button onclick="addStudent()">Add Student</button>
+  </div>
+
+  <div class="actions">
+    <button onclick="calculateAverage()">Calculate Average</button>
+    <button onclick="findTopStudent()">Find Top Student</button>
+  </div>
+
+  <p id="result"></p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Grade</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody id="studentList"></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
+>>>>>>> 47223bf977b7f51940f23005818810eee12499f4
